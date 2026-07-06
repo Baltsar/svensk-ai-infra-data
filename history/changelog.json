@@ -1,0 +1,2125 @@
+{
+  "entries": [
+    {
+      "date": "2026-06-24",
+      "provider_id": "berget-ai",
+      "field": "models",
+      "change": "changed",
+      "from": [
+        {
+          "name": "gemma-4-31B-it",
+          "type": "open",
+          "finetuning": false
+        }
+      ],
+      "to": [
+        {
+          "name": "Llama 3.3 70B Instruct",
+          "type": "open",
+          "version": "70B",
+          "context_tokens": 128000,
+          "category": "text",
+          "input_price": 0.9,
+          "output_price": 0.9
+        },
+        {
+          "name": "Llama 3.1 8B Instruct",
+          "type": "open",
+          "version": "8B",
+          "context_tokens": 128000,
+          "category": "text",
+          "input_price": 0.2,
+          "output_price": 0.2
+        },
+        {
+          "name": "Mistral Small 3.2 24B",
+          "type": "open",
+          "version": "24B",
+          "context_tokens": 128000,
+          "category": "text",
+          "input_price": 0.3,
+          "output_price": 0.3
+        },
+        {
+          "name": "GPT-OSS 120B",
+          "type": "open",
+          "version": "120B",
+          "context_tokens": 128000,
+          "category": "text",
+          "input_price": 0.3,
+          "output_price": 0.9
+        },
+        {
+          "name": "GLM 4.7 FP8",
+          "type": "open",
+          "context_tokens": 200000,
+          "category": "text",
+          "input_price": 0.7,
+          "output_price": 2.5
+        },
+        {
+          "name": "Multilingual-E5-large-instruct",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.03
+        },
+        {
+          "name": "Multilingual-E5-large",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.03
+        },
+        {
+          "name": "bge-reranker-v2-m3",
+          "type": "open",
+          "category": "reranking",
+          "input_price": 0.1
+        },
+        {
+          "name": "KB-Whisper-Large",
+          "type": "open",
+          "version": "svensk · €3/1000 min",
+          "category": "speech"
+        },
+        {
+          "name": "NB-Whisper Large",
+          "type": "open",
+          "version": "norsk · €3/1000 min",
+          "category": "speech"
+        },
+        {
+          "name": "Whisper Large v3",
+          "type": "open",
+          "version": "flerspråkig · €3/1000 min",
+          "category": "speech"
+        }
+      ],
+      "from_status": "confirmed",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-24",
+      "provider_id": "berget-ai",
+      "field": "pricing.price_per_1m_input_tokens",
+      "change": "changed",
+      "from": null,
+      "to": 0.2,
+      "from_status": "unknown",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-24",
+      "provider_id": "berget-ai",
+      "field": "pricing.price_per_1m_output_tokens",
+      "change": "changed",
+      "from": null,
+      "to": 0.2,
+      "from_status": "unknown",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-24",
+      "provider_id": "grunden-ai",
+      "field": "models",
+      "change": "changed",
+      "from": [
+        {
+          "name": "GLM 5.2",
+          "type": "open",
+          "version": "754B MoE / 40B aktiva",
+          "context_tokens": 200000,
+          "finetuning": false
+        }
+      ],
+      "to": [
+        {
+          "name": "GLM 5.2",
+          "type": "open",
+          "version": "754B MoE / 40B aktiva",
+          "context_tokens": 200000,
+          "finetuning": false,
+          "featured": true,
+          "category": "text"
+        }
+      ],
+      "from_status": "confirmed",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-24",
+      "provider_id": "staik",
+      "field": "models",
+      "change": "changed",
+      "from": null,
+      "to": [
+        {
+          "name": "Qwen3.6 35B-A3B",
+          "type": "open",
+          "version": "35B MoE",
+          "context_tokens": 262144,
+          "featured": true,
+          "category": "text"
+        },
+        {
+          "name": "Qwen3.5 9B",
+          "type": "open",
+          "version": "9.7B",
+          "context_tokens": 32768,
+          "category": "text"
+        },
+        {
+          "name": "Gemma 4 31B",
+          "type": "open",
+          "version": "31B (vision)",
+          "context_tokens": 98304,
+          "category": "text"
+        },
+        {
+          "name": "BGE-M3",
+          "type": "open",
+          "version": "568M embeddings",
+          "context_tokens": 8192,
+          "category": "embedding"
+        },
+        {
+          "name": "KB-Whisper Large",
+          "type": "open",
+          "version": "1.5B svensk transkribering",
+          "category": "speech"
+        }
+      ],
+      "from_status": "unknown",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-24",
+      "provider_id": "staik",
+      "field": "own_weights",
+      "change": "changed",
+      "from": null,
+      "to": false,
+      "from_status": "unknown",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "profitbyte",
+      "field": "(record)",
+      "change": "added"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "wayscloud",
+      "field": "(record)",
+      "change": "added"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "intric",
+      "field": "(record)",
+      "change": "added"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "aixia",
+      "field": "(record)",
+      "change": "added"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "ownership.foreign_parent",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "sovereignty.datacenter_locations",
+      "change": "field_added",
+      "to": [
+        {
+          "country": "Frankrike",
+          "role": "EU-residens (default)"
+        }
+      ],
+      "to_status": "claimed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "sovereignty.data_residency_guarantee",
+      "change": "field_added",
+      "to": true,
+      "to_status": "claimed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "sovereignty.cloud_act_exposure",
+      "change": "field_added",
+      "to": false,
+      "to_status": "claimed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "sovereignty.third_country_transfer",
+      "change": "changed",
+      "from": true,
+      "to": false,
+      "from_status": "claimed",
+      "to_status": "claimed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "models",
+      "change": "field_added",
+      "to": [
+        {
+          "name": "Mistral Large 3",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.5,
+          "output_price": 1.5
+        },
+        {
+          "name": "Mistral Medium 3.5",
+          "type": "open",
+          "category": "text",
+          "input_price": 1.5,
+          "output_price": 7.5
+        },
+        {
+          "name": "Mistral Small 4",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.15,
+          "output_price": 0.6
+        },
+        {
+          "name": "Ministral 3 8B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.15,
+          "output_price": 0.15
+        },
+        {
+          "name": "Ministral 3 3B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.1,
+          "output_price": 0.1
+        },
+        {
+          "name": "Devstral 2",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.4,
+          "output_price": 2
+        },
+        {
+          "name": "Codestral",
+          "type": "closed",
+          "category": "text",
+          "input_price": 0.3,
+          "output_price": 0.9
+        },
+        {
+          "name": "Mistral Embed",
+          "type": "closed",
+          "category": "embedding",
+          "input_price": 0.1
+        },
+        {
+          "name": "Voxtral Small",
+          "type": "open",
+          "category": "speech"
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "own_weights",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "api.openai_compatible",
+      "change": "field_added",
+      "to": true,
+      "to_status": "claimed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "api.base_url",
+      "change": "field_added",
+      "to": "https://api.mistral.ai/v1",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "api.docs_url",
+      "change": "field_added",
+      "to": "https://docs.mistral.ai",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "pricing.model",
+      "change": "field_added",
+      "to": "per_token",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "pricing.currency",
+      "change": "field_added",
+      "to": "USD",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "pricing.free_tier",
+      "change": "field_added",
+      "to": null,
+      "to_status": "unknown"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "mcp_support",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "compliance.gdpr_dpa_available",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "compliance.data_used_for_training",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "compliance.zero_retention",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "compliance.iso_27001",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "mistral-la-plateforme",
+      "field": "compliance.certifications",
+      "change": "field_added",
+      "to": [
+        {
+          "name": "SOC 2 Type II",
+          "achieved": true
+        },
+        {
+          "name": "ISO 27001",
+          "achieved": true
+        },
+        {
+          "name": "ISO 27701",
+          "achieved": true
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "availability_status",
+      "change": "changed",
+      "from": "live",
+      "to": "live",
+      "from_status": "claimed",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "ownership.country_hq",
+      "change": "field_added",
+      "to": "Frankrike",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "ownership.foreign_parent",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "models",
+      "change": "field_added",
+      "to": [
+        {
+          "name": "Llama 3.3 70B Instruct",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.9,
+          "output_price": 0.9
+        },
+        {
+          "name": "Qwen3.5 397B A17B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.6,
+          "output_price": 3.6
+        },
+        {
+          "name": "Qwen3.6 35B A3B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.25,
+          "output_price": 1.5
+        },
+        {
+          "name": "Qwen3 235B A22B Instruct",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.75,
+          "output_price": 2.25
+        },
+        {
+          "name": "Qwen3 Coder 30B A3B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.2,
+          "output_price": 0.8
+        },
+        {
+          "name": "Mistral Medium 3.5",
+          "type": "open",
+          "category": "text",
+          "input_price": 1.5,
+          "output_price": 7.5
+        },
+        {
+          "name": "Mistral Small 3.2 24B",
+          "type": "open",
+          "category": "vision",
+          "input_price": 0.15,
+          "output_price": 0.35
+        },
+        {
+          "name": "GPT-OSS 120B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.15,
+          "output_price": 0.6
+        },
+        {
+          "name": "GPT-OSS 20B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Llama 3.1 8B Instruct",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Mistral Nemo",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "DeepSeek R1 Distill Llama 70B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Qwen3 Embedding 8B",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.1
+        },
+        {
+          "name": "BGE Multilingual Gemma2",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.1
+        },
+        {
+          "name": "Whisper Large v3",
+          "type": "open",
+          "category": "speech"
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "own_weights",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "api.openai_compatible",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "api.base_url",
+      "change": "field_added",
+      "to": "https://api.scaleway.ai/v1",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "api.docs_url",
+      "change": "field_added",
+      "to": "https://www.scaleway.com/en/docs/generative-apis/",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "pricing.model",
+      "change": "field_added",
+      "to": "per_token",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "pricing.currency",
+      "change": "field_added",
+      "to": "EUR",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "pricing.free_tier",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "pricing.pricing_page_url",
+      "change": "field_added",
+      "to": "https://www.scaleway.com/en/pricing/model-as-a-service/",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "mcp_support",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "sovereignty.datacenter_locations",
+      "change": "field_added",
+      "to": [
+        {
+          "country": "Frankrike",
+          "city": "Paris",
+          "role": "fr-par"
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "sovereignty.data_residency_guarantee",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "sovereignty.cloud_act_exposure",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "sovereignty.third_country_transfer",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "compliance.gdpr_dpa_available",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "compliance.data_used_for_training",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "compliance.zero_retention",
+      "change": "field_added",
+      "to": true,
+      "to_status": "claimed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "compliance.iso_27001",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "compliance.certifications",
+      "change": "field_added",
+      "to": [
+        {
+          "name": "ISO/IEC 27001:2022",
+          "achieved": true
+        },
+        {
+          "name": "HDS (vårddata)",
+          "achieved": true
+        },
+        {
+          "name": "SecNumCloud",
+          "achieved": false
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "scaleway",
+      "field": "compliance.eu_ai_act_status",
+      "change": "field_added",
+      "to": "EU-suverän molnpositionering",
+      "to_status": "claimed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "availability_status",
+      "change": "changed",
+      "from": "live",
+      "to": "live",
+      "from_status": "unknown",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "ownership.country_hq",
+      "change": "field_added",
+      "to": "Frankrike",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "ownership.foreign_parent",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "models",
+      "change": "field_added",
+      "to": [
+        {
+          "name": "Mistral 7B Instruct",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.1,
+          "output_price": 0.1
+        },
+        {
+          "name": "Llama 3.3 70B Instruct",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.67,
+          "output_price": 0.67
+        },
+        {
+          "name": "Mistral Nemo",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.13,
+          "output_price": 0.13
+        },
+        {
+          "name": "GPT-OSS 20B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.04,
+          "output_price": 0.15
+        },
+        {
+          "name": "GPT-OSS 120B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.08,
+          "output_price": 0.4
+        },
+        {
+          "name": "Qwen3 Coder 30B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.06,
+          "output_price": 0.22
+        },
+        {
+          "name": "Mistral Small 3.2 24B",
+          "type": "open",
+          "category": "vision",
+          "input_price": 0.09,
+          "output_price": 0.28
+        },
+        {
+          "name": "Qwen2.5 VL 72B",
+          "type": "open",
+          "category": "vision",
+          "input_price": 0.91,
+          "output_price": 0.91
+        },
+        {
+          "name": "Qwen3 Embedding 8B",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.1
+        },
+        {
+          "name": "BGE Multilingual Gemma2",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.01
+        },
+        {
+          "name": "BGE M3",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.01
+        },
+        {
+          "name": "Whisper Large v3",
+          "type": "open",
+          "category": "speech"
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "own_weights",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "api.openai_compatible",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "api.base_url",
+      "change": "field_added",
+      "to": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "pricing.model",
+      "change": "field_added",
+      "to": "per_token",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "pricing.currency",
+      "change": "field_added",
+      "to": "EUR",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "pricing.free_tier",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "pricing.pricing_page_url",
+      "change": "field_added",
+      "to": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "mcp_support",
+      "change": "field_added",
+      "to": null,
+      "to_status": "unknown"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "sovereignty.datacenter_locations",
+      "change": "field_added",
+      "to": [
+        {
+          "country": "Frankrike",
+          "city": "Gravelines",
+          "role": "inferens"
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "sovereignty.data_residency_guarantee",
+      "change": "field_added",
+      "to": true,
+      "to_status": "claimed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "sovereignty.cloud_act_exposure",
+      "change": "field_added",
+      "to": false,
+      "to_status": "claimed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "sovereignty.third_country_transfer",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "compliance.gdpr_dpa_available",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "compliance.data_used_for_training",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "compliance.zero_retention",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "compliance.iso_27001",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ovhcloud",
+      "field": "compliance.certifications",
+      "change": "field_added",
+      "to": [
+        {
+          "name": "ISO 27000-serien",
+          "achieved": true
+        },
+        {
+          "name": "SOC",
+          "achieved": true
+        },
+        {
+          "name": "HDS (vårddata)",
+          "achieved": true
+        },
+        {
+          "name": "SecNumCloud (Nordfrankrike-region)",
+          "achieved": true
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "availability_status",
+      "change": "changed",
+      "from": "live",
+      "to": "live",
+      "from_status": "unknown",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "ownership.country_hq",
+      "change": "field_added",
+      "to": "Nederländerna",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "ownership.foreign_parent",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "models",
+      "change": "field_added",
+      "to": [
+        {
+          "name": "Llama 3.3 70B Instruct",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Llama 3.1 8B Instruct",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Llama 3.1 405B Instruct",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "DeepSeek R1",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "GPT-OSS 120B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "GPT-OSS 20B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Qwen3 Coder 480B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Mistral",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "BGE EN ICL",
+          "type": "open",
+          "category": "embedding"
+        },
+        {
+          "name": "E5 Mistral 7B",
+          "type": "open",
+          "category": "embedding"
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "own_weights",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "api.openai_compatible",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "api.base_url",
+      "change": "field_added",
+      "to": "https://api.tokenfactory.nebius.com/v1/",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "api.docs_url",
+      "change": "field_added",
+      "to": "https://docs.tokenfactory.nebius.com",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "pricing.model",
+      "change": "field_added",
+      "to": "per_token",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "pricing.currency",
+      "change": "field_added",
+      "to": "USD",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "pricing.free_tier",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "mcp_support",
+      "change": "field_added",
+      "to": null,
+      "to_status": "unknown"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "sovereignty.datacenter_locations",
+      "change": "field_added",
+      "to": [
+        {
+          "country": "Finland",
+          "role": "EU"
+        },
+        {
+          "country": "Frankrike",
+          "role": "EU"
+        },
+        {
+          "country": "USA"
+        },
+        {
+          "country": "Israel"
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "sovereignty.data_residency_guarantee",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "sovereignty.cloud_act_exposure",
+      "change": "field_added",
+      "to": null,
+      "to_status": "unknown"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "sovereignty.third_country_transfer",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "compliance.gdpr_dpa_available",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "compliance.data_used_for_training",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "compliance.zero_retention",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "compliance.iso_27001",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "compliance.certifications",
+      "change": "field_added",
+      "to": [
+        {
+          "name": "ISO/IEC 27001",
+          "achieved": true
+        },
+        {
+          "name": "ISO/IEC 27701",
+          "achieved": true
+        },
+        {
+          "name": "SOC 2 Type II (HIPAA)",
+          "achieved": true
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "nebius",
+      "field": "compliance.nis2_dora_relevance",
+      "change": "field_added",
+      "to": "NIS2/DORA-anpassad",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "availability_status",
+      "change": "changed",
+      "from": "live",
+      "to": "live",
+      "from_status": "unknown",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "ownership.country_hq",
+      "change": "field_added",
+      "to": "Tyskland",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "ownership.foreign_parent",
+      "change": "field_added",
+      "to": false,
+      "to_status": "claimed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "models",
+      "change": "field_added",
+      "to": [
+        {
+          "name": "Llama 3.1 8B Instruct",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.15,
+          "output_price": 0.15
+        },
+        {
+          "name": "Mistral Nemo Instruct",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.15,
+          "output_price": 0.15
+        },
+        {
+          "name": "Mistral Small 24B Instruct",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.1,
+          "output_price": 0.3
+        },
+        {
+          "name": "GPT-OSS 120B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.15,
+          "output_price": 0.65
+        },
+        {
+          "name": "Llama 3.3 70B Instruct",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.65,
+          "output_price": 0.65
+        },
+        {
+          "name": "Llama 3.1 405B Instruct",
+          "type": "open",
+          "category": "text",
+          "input_price": 1.75,
+          "output_price": 1.75
+        },
+        {
+          "name": "Qwen3 Coder 80B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.15,
+          "output_price": 0.8
+        },
+        {
+          "name": "LightOnOCR 2 1B",
+          "type": "open",
+          "category": "vision",
+          "input_price": 0.15,
+          "output_price": 0.3
+        },
+        {
+          "name": "Paraphrase Multilingual MPNet",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.01
+        },
+        {
+          "name": "BGE Large EN v1.5",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.015
+        },
+        {
+          "name": "BGE M3",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.02
+        },
+        {
+          "name": "Qwen3 VL Embedding 8B",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.1
+        },
+        {
+          "name": "Qwen3 VL Reranker 8B",
+          "type": "open",
+          "category": "reranking",
+          "input_price": 0.04
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "own_weights",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "api.openai_compatible",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "api.base_url",
+      "change": "field_added",
+      "to": "https://openai.inference.de-txl.ionos.com/v1",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "pricing.model",
+      "change": "field_added",
+      "to": "per_token",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "pricing.currency",
+      "change": "field_added",
+      "to": "EUR",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "pricing.free_tier",
+      "change": "field_added",
+      "to": null,
+      "to_status": "unknown"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "pricing.pricing_page_url",
+      "change": "field_added",
+      "to": "https://docs.ionos.com/cloud/support/general-information/price-list/ionos-cloud-se-de",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "mcp_support",
+      "change": "field_added",
+      "to": null,
+      "to_status": "unknown"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "sovereignty.datacenter_locations",
+      "change": "field_added",
+      "to": [
+        {
+          "country": "Tyskland",
+          "city": "Berlin/Frankfurt",
+          "role": "inferens"
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "sovereignty.data_residency_guarantee",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "sovereignty.cloud_act_exposure",
+      "change": "field_added",
+      "to": false,
+      "to_status": "claimed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "sovereignty.third_country_transfer",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "compliance.gdpr_dpa_available",
+      "change": "field_added",
+      "to": true,
+      "to_status": "claimed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "compliance.data_used_for_training",
+      "change": "field_added",
+      "to": false,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "compliance.zero_retention",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "compliance.iso_27001",
+      "change": "field_added",
+      "to": true,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "compliance.certifications",
+      "change": "field_added",
+      "to": [
+        {
+          "name": "ISO 27001",
+          "achieved": true
+        },
+        {
+          "name": "ISO 50001",
+          "achieved": true
+        },
+        {
+          "name": "BSI C5 (BSI-543)",
+          "achieved": true
+        },
+        {
+          "name": "Gaia-X",
+          "achieved": true
+        }
+      ],
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-06-25",
+      "provider_id": "ionos-ai",
+      "field": "compliance.eu_ai_act_status",
+      "change": "field_added",
+      "to": "Distributör (oförändrade modeller) / Leverantör (modifierade)",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-04",
+      "provider_id": "profitbyte",
+      "field": "api.openai_compatible",
+      "change": "changed",
+      "from": null,
+      "to": true,
+      "from_status": "unknown",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-04",
+      "provider_id": "ovhcloud",
+      "field": "mcp_support",
+      "change": "changed",
+      "from": null,
+      "to": true,
+      "from_status": "unknown",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-04",
+      "provider_id": "nebius",
+      "field": "mcp_support",
+      "change": "changed",
+      "from": null,
+      "to": true,
+      "from_status": "unknown",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-04",
+      "provider_id": "ionos-ai",
+      "field": "mcp_support",
+      "change": "changed",
+      "from": null,
+      "to": true,
+      "from_status": "unknown",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-04",
+      "provider_id": "profitbyte",
+      "field": "api.openai_compatible",
+      "change": "changed",
+      "from": true,
+      "to": null,
+      "from_status": "confirmed",
+      "to_status": "unknown"
+    },
+    {
+      "date": "2026-07-04",
+      "provider_id": "nebius",
+      "field": "mcp_support",
+      "change": "changed",
+      "from": true,
+      "to": null,
+      "from_status": "confirmed",
+      "to_status": "unknown"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "glesys",
+      "field": "(record)",
+      "change": "added"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "evroc",
+      "field": "(record)",
+      "change": "added"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "airon",
+      "field": "(record)",
+      "change": "added"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "nordference",
+      "field": "(record)",
+      "change": "added"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "grunden-ai",
+      "field": "compliance.gdpr_dpa_available",
+      "change": "changed",
+      "from": true,
+      "to": true,
+      "from_status": "claimed",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "berget-ai",
+      "field": "compliance.gdpr_dpa_available",
+      "change": "changed",
+      "from": true,
+      "to": true,
+      "from_status": "claimed",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "berget-ai",
+      "field": "compliance.iso_27001",
+      "change": "changed",
+      "from": null,
+      "to": false,
+      "from_status": "unknown",
+      "to_status": "planned"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "wayscloud",
+      "field": "models",
+      "change": "changed",
+      "from": [
+        {
+          "name": "DeepSeek V3",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "DeepSeek V3.1",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "DeepSeek R1",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Qwen3 235B Instruct",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Qwen3 235B Thinking",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Llama 3.3 70B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Mixtral 8x7B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "GPT-OSS 120B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "GPT-OSS 20B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Gemma 3n E4B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Kimi K2.5",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Qwen3.5 9B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Qwen3 Coder 480B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Qwen3 VL 8B",
+          "type": "open",
+          "category": "vision"
+        },
+        {
+          "name": "Embedding Multilingual",
+          "type": "open",
+          "category": "embedding"
+        },
+        {
+          "name": "LlamaGuard 4",
+          "type": "open",
+          "category": "text"
+        }
+      ],
+      "to": [
+        {
+          "name": "DeepSeek V3",
+          "type": "open",
+          "category": "text",
+          "input_price": 5.95,
+          "output_price": 5.95
+        },
+        {
+          "name": "DeepSeek V3.1",
+          "type": "open",
+          "category": "text",
+          "input_price": 2.79,
+          "output_price": 2.79
+        },
+        {
+          "name": "DeepSeek R1",
+          "type": "open",
+          "category": "text",
+          "input_price": 2.98,
+          "output_price": 34
+        },
+        {
+          "name": "Qwen3 235B Instruct",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.93,
+          "output_price": 0.93
+        },
+        {
+          "name": "Qwen3 235B Thinking",
+          "type": "open",
+          "category": "text",
+          "input_price": 1.28,
+          "output_price": 14.88
+        },
+        {
+          "name": "Llama 3.3 70B",
+          "type": "open",
+          "category": "text",
+          "input_price": 4.09,
+          "output_price": 4.09
+        },
+        {
+          "name": "Mixtral 8x7B",
+          "type": "open",
+          "category": "text",
+          "input_price": 3.4,
+          "output_price": 3.4
+        },
+        {
+          "name": "GPT-OSS 120B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.7,
+          "output_price": 0.7
+        },
+        {
+          "name": "GPT-OSS 20B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.233,
+          "output_price": 0.233
+        },
+        {
+          "name": "Gemma 3n E4B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.093,
+          "output_price": 0.093
+        },
+        {
+          "name": "Kimi K2.5",
+          "type": "open",
+          "category": "text",
+          "input_price": 2.33,
+          "output_price": 2.33
+        },
+        {
+          "name": "Qwen3.5 9B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.47,
+          "output_price": 0.47
+        },
+        {
+          "name": "Qwen3 Coder 480B",
+          "type": "open",
+          "category": "text",
+          "input_price": 10.2,
+          "output_price": 10.2
+        },
+        {
+          "name": "Qwen3 VL 8B",
+          "type": "open",
+          "category": "vision"
+        },
+        {
+          "name": "Embedding Multilingual",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.093,
+          "output_price": 0.093
+        },
+        {
+          "name": "LlamaGuard 4",
+          "type": "open",
+          "category": "text",
+          "input_price": 2.13,
+          "output_price": 2.13
+        }
+      ],
+      "from_status": "confirmed",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "wayscloud",
+      "field": "pricing.price_per_1m_input_tokens",
+      "change": "field_added",
+      "to": 0.093,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "wayscloud",
+      "field": "pricing.price_per_1m_output_tokens",
+      "change": "field_added",
+      "to": 0.093,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "evroc",
+      "field": "models",
+      "change": "changed",
+      "from": [
+        {
+          "name": "Llama 3.3 70B Instruct",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "GPT-OSS 120B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Qwen3.6 35B-A3B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "GLM 5.2",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Gemma 4 26B",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Kimi K2.6",
+          "type": "open",
+          "category": "text"
+        },
+        {
+          "name": "Qwen3 VL 30B A3B",
+          "type": "open",
+          "category": "vision"
+        },
+        {
+          "name": "Qwen3 Embedding 8B",
+          "type": "open",
+          "category": "embedding"
+        },
+        {
+          "name": "Multilingual-E5-large-instruct",
+          "type": "open",
+          "category": "embedding"
+        },
+        {
+          "name": "KB-Whisper-Large",
+          "type": "open",
+          "category": "speech"
+        },
+        {
+          "name": "Whisper Large v3",
+          "type": "open",
+          "category": "speech"
+        },
+        {
+          "name": "Whisper Large v3 Turbo",
+          "type": "open",
+          "category": "speech"
+        },
+        {
+          "name": "Voxtral Small",
+          "type": "open",
+          "category": "speech"
+        }
+      ],
+      "to": [
+        {
+          "name": "Llama 3.3 70B Instruct",
+          "type": "open",
+          "category": "text",
+          "input_price": 1,
+          "output_price": 1
+        },
+        {
+          "name": "GPT-OSS 120B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.2,
+          "output_price": 0.8
+        },
+        {
+          "name": "Qwen3.6 35B-A3B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.3,
+          "output_price": 1.2
+        },
+        {
+          "name": "GLM 5.2",
+          "type": "open",
+          "category": "text",
+          "input_price": 1.25,
+          "output_price": 5
+        },
+        {
+          "name": "Gemma 4 26B",
+          "type": "open",
+          "category": "text",
+          "input_price": 0.125,
+          "output_price": 0.5
+        },
+        {
+          "name": "Kimi K2.6",
+          "type": "open",
+          "category": "text",
+          "input_price": 1.25,
+          "output_price": 5
+        },
+        {
+          "name": "Qwen3 VL 30B A3B",
+          "type": "open",
+          "category": "vision",
+          "input_price": 0.2,
+          "output_price": 0.8
+        },
+        {
+          "name": "Qwen3 Embedding 8B",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.1,
+          "output_price": 0.1
+        },
+        {
+          "name": "Multilingual-E5-large-instruct",
+          "type": "open",
+          "category": "embedding",
+          "input_price": 0.1,
+          "output_price": 0.1
+        },
+        {
+          "name": "KB-Whisper-Large",
+          "type": "open",
+          "category": "speech"
+        },
+        {
+          "name": "Whisper Large v3",
+          "type": "open",
+          "category": "speech"
+        },
+        {
+          "name": "Whisper Large v3 Turbo",
+          "type": "open",
+          "category": "speech"
+        },
+        {
+          "name": "Voxtral Small",
+          "type": "open",
+          "category": "speech"
+        }
+      ],
+      "from_status": "confirmed",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "evroc",
+      "field": "pricing.model",
+      "change": "changed",
+      "from": "per_token",
+      "to": "per_token",
+      "from_status": "claimed",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "evroc",
+      "field": "pricing.currency",
+      "change": "changed",
+      "from": null,
+      "to": "EUR",
+      "from_status": "unknown",
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "evroc",
+      "field": "pricing.price_per_1m_input_tokens",
+      "change": "field_added",
+      "to": 0.125,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "evroc",
+      "field": "pricing.price_per_1m_output_tokens",
+      "change": "field_added",
+      "to": 0.5,
+      "to_status": "confirmed"
+    },
+    {
+      "date": "2026-07-05",
+      "provider_id": "nordference",
+      "field": "compliance.eu_ai_act_status",
+      "change": "field_added",
+      "to": "Adresserad/nämnd (leverantörsangivet)",
+      "to_status": "claimed"
+    },
+    {
+      "date": "2026-07-06",
+      "provider_id": "profitbyte",
+      "field": "availability_status",
+      "change": "changed",
+      "from": "live",
+      "to": "coming_soon",
+      "from_status": "claimed",
+      "to_status": "confirmed"
+    }
+  ]
+}

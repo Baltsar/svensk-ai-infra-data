@@ -1,0 +1,343 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.se/schemas/provider.json",
+  "title": "AI Infrastructure Provider (evidence-graph record)",
+  "description": "Canonical record for one provider. Every comparison-relevant attribute is a Fact (value + provenance), never a bare value. This provenance is the moat.",
+  "type": "object",
+  "definitions": {
+    "fact": {
+      "type": "object",
+      "description": "A single claim about a provider, with provenance. Reused for every comparison field.",
+      "properties": {
+        "value": {
+          "description": "The actual value. Type depends on the field (bool/string/number/array).",
+          "type": [
+            "boolean",
+            "string",
+            "number",
+            "array",
+            "null"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "confirmed",
+            "claimed",
+            "planned",
+            "unknown",
+            "not_applicable"
+          ],
+          "description": "confirmed = verified against primary source; claimed = provider asserts it, unverified; planned = stated as a goal/coming-soon; unknown = not yet researched; not_applicable."
+        },
+        "source_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "source_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "provider_site",
+            "provider_docs",
+            "pricing_page",
+            "press",
+            "regulator",
+            "third_party",
+            null
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Short context, conflicts between sources, caveats."
+        },
+        "verified_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "verified_by": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "scraper",
+            "manual",
+            null
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "status",
+        "verified_at"
+      ],
+      "if": {
+        "properties": {
+          "status": {
+            "const": "confirmed"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "required": [
+          "source_url",
+          "verified_at"
+        ],
+        "properties": {
+          "source_url": {
+            "type": "string",
+            "minLength": 8
+          },
+          "verified_at": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "slug, e.g. 'berget-ai'"
+    },
+    "name": {
+      "type": "string"
+    },
+    "legal_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "website": {
+      "type": "string",
+      "format": "uri"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "commercial_inference",
+        "platform_assistant",
+        "hpc_public",
+        "infra_datacenter",
+        "eu_comparator"
+      ],
+      "description": "commercial_inference = the core comparison set; the rest are context/benchmark."
+    },
+    "availability_status": {
+      "allOf": [
+        {
+          "$ref": "#/definitions/fact"
+        },
+        {
+          "properties": {
+            "value": {
+              "enum": [
+                "live",
+                "beta",
+                "coming_soon",
+                "partners_only",
+                null
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "ownership": {
+      "type": "object",
+      "properties": {
+        "country_hq": {
+          "$ref": "#/definitions/fact"
+        },
+        "ownership_jurisdiction": {
+          "$ref": "#/definitions/fact"
+        },
+        "foreign_parent": {
+          "$ref": "#/definitions/fact",
+          "description": "value: boolean"
+        }
+      }
+    },
+    "models": {
+      "$ref": "#/definitions/fact",
+      "description": "value: array of {name, type:'open'|'closed', version, context_tokens, finetuning:boolean}"
+    },
+    "own_weights": {
+      "$ref": "#/definitions/fact",
+      "description": "value: boolean — own trained weights vs hosting others'"
+    },
+    "pricing": {
+      "type": "object",
+      "properties": {
+        "model": {
+          "$ref": "#/definitions/fact",
+          "description": "value: 'per_token'|'per_hour'|'per_gpu'|'flat_monthly'|'hybrid'"
+        },
+        "currency": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/fact"
+            },
+            {
+              "properties": {
+                "value": {
+                  "enum": [
+                    "SEK",
+                    "EUR",
+                    "USD",
+                    null
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "price_per_1m_input_tokens": {
+          "$ref": "#/definitions/fact",
+          "description": "value: number, in currency above"
+        },
+        "price_per_1m_output_tokens": {
+          "$ref": "#/definitions/fact",
+          "description": "value: number"
+        },
+        "free_tier": {
+          "$ref": "#/definitions/fact",
+          "description": "value: boolean or short string"
+        },
+        "pricing_page_url": {
+          "$ref": "#/definitions/fact"
+        }
+      }
+    },
+    "api": {
+      "type": "object",
+      "properties": {
+        "openai_compatible": {
+          "$ref": "#/definitions/fact",
+          "description": "value: boolean"
+        },
+        "base_url": {
+          "$ref": "#/definitions/fact"
+        },
+        "sdks": {
+          "$ref": "#/definitions/fact",
+          "description": "value: array of strings"
+        },
+        "rate_limits": {
+          "$ref": "#/definitions/fact"
+        },
+        "sla_uptime": {
+          "$ref": "#/definitions/fact"
+        },
+        "docs_url": {
+          "$ref": "#/definitions/fact"
+        }
+      }
+    },
+    "mcp_support": {
+      "$ref": "#/definitions/fact",
+      "description": "value: boolean/short string. MCP = Anthropic's Model Context Protocol (NOT Meta's)."
+    },
+    "sovereignty": {
+      "type": "object",
+      "description": "The painful, decision-deciding fields. Treat these as first-class.",
+      "properties": {
+        "datacenter_locations": {
+          "$ref": "#/definitions/fact",
+          "description": "value: array of {country, city, role}"
+        },
+        "data_residency_guarantee": {
+          "$ref": "#/definitions/fact",
+          "description": "value: boolean"
+        },
+        "third_country_transfer": {
+          "$ref": "#/definitions/fact",
+          "description": "value: boolean — any processing/transfer outside EEA"
+        },
+        "cloud_act_exposure": {
+          "$ref": "#/definitions/fact",
+          "description": "value: boolean — subject to US extraterritorial law"
+        },
+        "redundancy": {
+          "$ref": "#/definitions/fact"
+        },
+        "energy_sustainability": {
+          "$ref": "#/definitions/fact"
+        }
+      }
+    },
+    "compliance": {
+      "type": "object",
+      "properties": {
+        "gdpr_dpa_available": {
+          "$ref": "#/definitions/fact",
+          "description": "value: boolean"
+        },
+        "subprocessors_list_url": {
+          "$ref": "#/definitions/fact"
+        },
+        "zero_retention": {
+          "$ref": "#/definitions/fact",
+          "description": "value: boolean"
+        },
+        "data_used_for_training": {
+          "$ref": "#/definitions/fact",
+          "description": "value: boolean"
+        },
+        "eu_ai_act_status": {
+          "$ref": "#/definitions/fact"
+        },
+        "iso_27001": {
+          "$ref": "#/definitions/fact",
+          "description": "value: boolean. Use status='planned' for stated-but-not-achieved."
+        },
+        "nis2_dora_relevance": {
+          "$ref": "#/definitions/fact"
+        },
+        "certifications": {
+          "$ref": "#/definitions/fact",
+          "description": "value: array of {name, achieved:boolean}. ACHIEVED vs PLANNED is decision-critical."
+        },
+        "sector_fit": {
+          "$ref": "#/definitions/fact",
+          "description": "value: array e.g. ['healthcare','finance','public_sector']"
+        }
+      }
+    },
+    "record_created_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "record_updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "last_full_review": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "website",
+    "category",
+    "record_updated_at"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source": "ECB via frankfurter.dev",
+  "base": "EUR",
+  "date": "2026-07-03",
+  "rates": {
+    "DKK": 7.4746,
+    "GBP": 0.8572,
+    "NOK": 11.269,
+    "SEK": 11.0315,
+    "USD": 1.1448
+  }
+}
